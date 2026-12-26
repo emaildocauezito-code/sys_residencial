@@ -1,0 +1,47 @@
+/* Foto e conteúdo ficam no próprio dispositivo; as demais telas mantêm o tema. */
+.screen.lock-screen{
+  --ink:#fff;--muted:#eef2f8;--line:#ffffff30;
+  background-color:#263f54;
+  background-image:linear-gradient(180deg,#081c3026 0%,#05152508 35%,#06132370 100%),var(--wallpaper,url('assets/lake-wallpaper.jpg'));
+  background-size:cover;background-position:center;
+  display:flex;flex-direction:column;overflow:hidden;
+}
+.lock-screen>.topbar{position:relative;z-index:1;padding:18px 25px 5px;color:#fff;text-shadow:0 1px 8px #13233770;flex:none}
+.lock-screen .place{font-size:1em;font-weight:500;letter-spacing:.1px}
+.lock-screen>.home{position:relative;z-index:1;flex:1;min-height:0;padding:0 26px 10px;display:flex;flex-direction:column;overflow:auto;scrollbar-width:none}
+.lock-screen .clock-area{padding:16px 0 20px;flex:none;color:#fff;text-shadow:0 2px 24px #14213830}
+.lock-screen .date{font-size:1.12em;font-weight:500;letter-spacing:.1px;color:#fff;margin:0 0 1px}
+.lock-screen .clock-line{gap:8px;align-items:baseline}
+.lock-screen .clock{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5em;font-weight:200;letter-spacing:-.065em;line-height:1.08;font-variant-numeric:tabular-nums}
+.lock-screen .seconds{font-family:ui-sans-serif,system-ui,sans-serif;font-size:1.45em;font-weight:400;min-width:25px;color:#ffffffe0;font-variant-numeric:tabular-nums}
+.lock-screen .widgets{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 auto;width:100%;max-width:710px}
+.lock-screen .widgets .card{min-width:0;min-height:119px;padding:12px 13px;border:1px solid #ffffff21;border-radius:20px;background:linear-gradient(130deg,#ffffff20,#d9e8ff0d);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 6px 20px #0b192a0c;text-shadow:0 1px 5px #15243740;color:#fff}
+.lock-screen .card-title{font-size:.86em;gap:6px;font-weight:600;margin-bottom:10px;line-height:1.2}
+.lock-screen .card .symbol,.lock-screen .card .symbol.medicamentos,.lock-screen .card .symbol.compras{width:18px;height:20px;background:none;color:#fff;font-size:16px;flex:none;border-radius:0}
+.lock-screen .widget-item{font-size:.9em;gap:7px;margin:6px 0;align-items:flex-start;line-height:1.3}
+.lock-screen .widget-item>div{min-width:0;overflow-wrap:anywhere}
+.lock-screen .widget-item button{width:24px;height:24px;min-width:24px;min-height:24px;border:1.5px solid #ffffff9c;background:#ffffff06;margin-top:-2px;color:white}
+.lock-screen .widget-item button:active{background:#ffffff55}
+.lock-screen .widget-item small{font-size:.83em;color:#ffffffc7;margin-top:2px}
+.lock-screen .empty{font-size:.85em;color:#ffffffc7;line-height:1.5;margin:2px 0}
+.lock-screen .home-indicator{height:4px;width:90px;border-radius:10px;flex:none;background:#ffffffb3;margin: auto auto 0;position:relative;top:0}
+.screen.lock-screen.is-resting{background-image:linear-gradient(#000000eb,#000000eb),var(--wallpaper,url('assets/lake-wallpaper.jpg'));background-color:#000}
+.lock-screen.is-resting .widgets .card{background:#ffffff03;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;border-color:#ffffff0a}
+.lock-screen.is-resting .home-indicator{visibility:hidden}
+.wallpaper-setting{align-items:center}.wallpaper-setting>span{font-size:.9em}.wallpaper-setting small{display:block;font-size:.8em;color:var(--muted);margin-top:4px}.wallpaper-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.wallpaper-actions button{border:0;border-radius:12px;background:color-mix(in srgb,var(--surface) 65%,transparent);color:var(--ink);padding:10px 13px;font-size:.85em}.wallpaper-actions button:active{background:var(--track)}.wallpaper-reset{display:none}.screen[data-custom-wallpaper=true] .wallpaper-reset{display:block}.wallpaper-message{color:var(--muted);font-size:.8em;line-height:1.4}.wallpaper-message:empty{display:none}
+@media(max-width:700px){
+  .lock-screen>.topbar{padding:13px 17px 5px}
+  .lock-screen>.home{padding:0 17px 9px}
+  .lock-screen .clock-area{padding:13px 0 17px}
+  .lock-screen .clock{font-size:8.2em}
+  .lock-screen .date{font-size:1.07em}
+  .lock-screen .widgets{gap:9px}
+  .lock-screen .widgets .card{padding:10px 9px;min-height:102px;border-radius:17px}
+  .lock-screen .card-title{font-size:.86em;margin-bottom:8px;gap:5px}
+  .lock-screen .widget-item{font-size:.9em;gap:5px;margin:6px 0}
+  .lock-screen .widget-item button{width:21px;height:21px;min-width:21px;min-height:21px}
+  .lock-screen .card .symbol{width:15px;font-size:14px}
+  .lock-screen .seconds{font-size:1.35em;min-width:22px}
+  .lock-screen .home-indicator{width:76px;height:3px}
+  .wallpaper-actions button{padding:8px 10px}
+}
