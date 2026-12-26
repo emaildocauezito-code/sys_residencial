@@ -1,0 +1,31 @@
+/* O desfoque é aplicado só à foto; os ícones permanecem nítidos. */
+.screen.tools-screen{--ink:#fff;--muted:#ffffffd9;--line:#ffffff26;--tools-blur:19px;background:#213548;isolation:isolate;overflow:hidden;display:flex;flex-direction:column}
+.tools-screen::before{content:'';position:absolute;z-index:-2;inset:-35px;background-image:var(--wallpaper,url('assets/lake-wallpaper.jpg'));background-position:center;background-size:cover;filter:blur(var(--tools-blur));pointer-events:none}
+.tools-screen::after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,#0d172746,#0a142662);pointer-events:none}
+.screen.tools-screen.tools-sharp{--tools-blur:0px}
+.tools-screen>.topbar{padding:18px 25px 5px;flex:none;text-shadow:0 1px 7px #0005}
+.tools-screen .place{font-weight:500;letter-spacing:.1px}
+.tools-screen>.tools-view{flex:1;min-height:0;padding:0 25px 20px;overflow:auto;display:flex;flex-direction:column}
+.tools-navigation{display:flex;align-items:center;justify-content:space-between;flex:none;margin-bottom:5px}
+.tools-navigation .view-head{margin:0}.tools-navigation .back{color:#fff}
+.wallpaper-shortcut{width:34px;height:34px;display:grid;place-items:center;background:none;border:0;color:#ffffffe0;border-radius:50%;padding:7px}
+.wallpaper-shortcut svg{height:20px;width:20px}.wallpaper-shortcut:active{background:#ffffff25}
+.tools-screen .tools{flex:1;align-content:center;gap:17px 20px;grid-template-columns:repeat(4,minmax(0,1fr));padding:8px 10px}
+.tools-screen .tool{color:#fff;background:none;min-width:0;min-height:105px;font-size:.94em;font-weight:500;gap:10px;text-shadow:0 1px 8px #06122366}
+.tools-screen .tool .symbol{width:55px;height:55px;border-radius:17px;box-shadow:inset 0 1px 1px #ffffff52,0 4px 12px #0b172a19;text-shadow:none;font-size:27px}
+.tools-screen .tool:nth-child(1) .symbol{background:linear-gradient(145deg,#d4e9d0,#a9caa4);color:#436944}
+.tools-screen .tool:nth-child(2) .symbol{background:linear-gradient(145deg,#f2dfd3,#dab79e);color:#906248}
+.tools-screen .tool:nth-child(3) .symbol{background:linear-gradient(145deg,#d9e8fa,#a7c5e2);color:#466c93}
+.tools-screen .tool:nth-child(4) .symbol{background:linear-gradient(145deg,#e4dcf4,#c0acd9);color:#72578f}
+.tools-screen .tool:nth-child(5) .symbol{background:linear-gradient(145deg,#f5e7c5,#dcc38c);color:#8a6e33}
+.tools-screen .tool:nth-child(6) .symbol{background:linear-gradient(145deg,#cceae5,#91c6bd);color:#39756d}
+.tools-screen .tool:nth-child(7) .symbol{background:linear-gradient(145deg,#f0dce5,#d4a9b9);color:#925870}
+.tools-screen .tool:nth-child(8) .symbol{background:linear-gradient(145deg,#e2e8ee,#bbc9d6);color:#576b7d}
+.photo-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:12px 0 15px}
+.photo-option{position:relative;display:flex;flex-direction:column;gap:9px;align-items:center;background:none;border:0;border-radius:0;color:var(--ink);font:inherit;font-size:.9em;padding:0;min-width:0}
+.photo-option img{width:100%;height:auto;aspect-ratio:1.35;object-fit:cover;display:block;border-radius:12px}
+.photo-selected{position:absolute;right:8px;top:8px;display:none;place-items:center;width:23px;height:23px;border-radius:50%;background:#fff;color:#385f4d;font-size:14px;box-shadow:0 1px 6px #0003}
+.photo-option[aria-pressed=true] .photo-selected{display:grid}
+.photo-upload-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:10px 0;color:var(--muted);font-size:.9em}
+.theme-link>span:last-child>.wallpaper-label{font-size:inherit}
+@media(max-width:700px){.tools-screen>.topbar{padding:13px 17px 5px}.tools-screen>.tools-view{padding:0 17px 13px}.tools-screen .tools{gap:12px 10px;padding:3px 0}.tools-screen .tool{min-height:80px;gap:8px}.tools-screen .tool .symbol{width:44px;height:44px;border-radius:14px;font-size:23px}.wallpaper-shortcut{height:29px;width:29px;padding:5px}.wallpaper-shortcut svg{height:18px;width:18px}.photo-options{gap:10px;padding:7px 0 10px}.photo-option img{border-radius:10px}.photo-option{gap:6px}.photo-selected{width:20px;height:20px;top:6px;right:6px;font-size:12px}}
