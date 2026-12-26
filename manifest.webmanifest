@@ -1,0 +1,11 @@
+{
+  "id": "./",
+  "name": "Ajuda em Casa",
+  "short_name": "Ajuda em Casa",
+  "lang": "pt-BR",
+  "start_url": "./?modo=app",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c2c2c",
+  "theme_color": "#1c2c2c"
+}
